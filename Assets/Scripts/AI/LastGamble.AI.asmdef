@@ -1,0 +1,16 @@
+{
+    "name": "LastGamble.AI",
+    "rootNamespace": "LastGamble.AI",
+    "references": [
+        "LastGamble.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}

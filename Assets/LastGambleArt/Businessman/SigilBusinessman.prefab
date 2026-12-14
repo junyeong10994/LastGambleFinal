@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8720376521404464725
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -2221066488003997032, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.012421627
+      objectReference: {fileID: 0}
+    - target: {fileID: -2221066488003997032, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.003969542
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_Name
+      value: SigilBusinessman
+      objectReference: {fileID: 0}
+    - target: {fileID: 2281454915035752720, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 6f0240c69f9a1684f9d0703245624823, type: 2}
+    - target: {fileID: 2434677825538991692, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.2228335
+      objectReference: {fileID: 0}
+    - target: {fileID: 2434677825538991692, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.15971005
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 7fbbeb1d5823ef544840258300b45680, type: 2}
+    - target: {fileID: 5866666021909216657, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_CullingMode
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7900694555222506708, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.019881947
+      objectReference: {fileID: 0}
+    - target: {fileID: 7900694555222506708, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.09560574
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4973844929180776245}
+  m_SourcePrefab: {fileID: 100100000, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+--- !u!1 &8486024075338384132 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: de91e03021ef2fa43946f0025bc766d9, type: 3}
+  m_PrefabInstance: {fileID: 8720376521404464725}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4973844929180776245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8486024075338384132}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23bf4286b114b3f439bbaa9bc26bf72b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: LastGamble.Runtime::LastGamble.Presentation.SigilHousewifeMotion

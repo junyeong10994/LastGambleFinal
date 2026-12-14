@@ -1,0 +1,27 @@
+# Subtitles for 2.0. The 1.x text assets remain the legacy sources.
+intro = 얼마나 지났는지 모르겠다.
+intro = 돈을 잃었다는 것만 기억났다.
+intro = 그 뒤로는 아무것도 떠오르지 않았다.
+wake = 몸을 움직이려는데, 사슬에 걸렸다.
+ending = 눈을 떴다.
+ending = 테이블은 없었다. 병원이었다.
+ending = 빚도, 가족도, 나를 외면한 얼굴도 기억났다.
+ending = 모든 게 끝났다고 생각했다.
+ending = 그런데 거기서도 이기고 돌아왔다.
+ending = 한 번쯤은 더 이길 수 있지 않을까.
+final = 다시 그곳으로 발이 향했다.
+dealer_wake = 정신이 들었군.
+dealer_rules = 패를 겨뤄라. 이긴 자가 쏜다.
+dealer_first = 시작하지.
+dealer_next = 새 상대다.
+dealer_boss = 이제 내 차례군.
+dealer_choose = 한 장을 내려놓아라.
+dealer_board = 공용 카드다.
+dealer_showdown = 패를 보여라.
+dealer_turn = 승자의 차례다.
+dealer_reload = 다시 장전하지.
+dealer_last = 하나 남았군.
+dealer_exit = 다음.
+dealer_omen = 잠시 앞을 보여 주지.
+dealer_loss = 여기까지다.
+dealer_ending = 이겼군. 돌아가라.

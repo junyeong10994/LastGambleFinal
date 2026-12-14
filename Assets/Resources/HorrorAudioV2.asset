@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d1eb061eebf57e5aed1d83b97f018da, type: 3}
+  m_Name: HorrorAudioV2
+  m_EditorClassIdentifier: LastGamble.Runtime::LastGamble.Data.HorrorAudioClips
+  Title: {fileID: 8300000, guid: b0ff2a7767ac5c978461b06640ac29c5, type: 3}
+  Gambling: {fileID: 8300000, guid: 3c9395db0fdd5b8c9526f9bd2ffd84a1, type: 3}
+  Reaper: {fileID: 8300000, guid: 6d03a70705a851b5a77a21537a9e0a51, type: 3}
+  Ending: {fileID: 8300000, guid: 731dbccd7c8d544bac421eedf8a5ff14, type: 3}
+  RoomAmbience: {fileID: 8300000, guid: 162fb72c646e5217a4704ceb76584cb5, type: 3}
+  TensionLow: {fileID: 8300000, guid: 7b26b9ec6a6654f4bb056bb143491723, type: 3}
+  HeartbeatSlow: {fileID: 8300000, guid: ebb042a713d958f79cc3b7aadf5528ee, type: 3}
+  HeartbeatFast: {fileID: 8300000, guid: d788df41843a5b6a9e5724b6a93dc01a, type: 3}
+  Tinnitus: {fileID: 8300000, guid: e14725ace1b35d3db215150a8870c95e, type: 3}
+  LampElectric: {fileID: 8300000, guid: 66cc748538b952a3ba2f9018087c8a0d, type: 3}
+  CardShuffle: {fileID: 8300000, guid: 0565a66a9a3350d990559e5f512a99ba, type: 3}
+  CardDeal: {fileID: 8300000, guid: 572f49209ba15283a0308078dfec62c8, type: 3}
+  CardFlip: {fileID: 8300000, guid: b4e782eb532a59e5bdab2cc5dfed498e, type: 3}
+  CandleOn: {fileID: 8300000, guid: 23756dbfd42552c2bbd11b0d57910929, type: 3}
+  CandleOff: {fileID: 8300000, guid: 35632acc76195f428be4a36df8c7775e, type: 3}
+  CigarettePack: {fileID: 8300000, guid: 59f4c491b7715af1b0d3fa19404bc4fa, type: 3}
+  LighterClick: {fileID: 8300000, guid: 5c992732700d55599f868ae325310183, type: 3}
+  BottleOpen: {fileID: 8300000, guid: b3bc41d89cc05418ab163c32eaa06a32, type: 3}
+  BottleDrink: {fileID: 8300000, guid: 3a5c6cd46e965999b62f7af1654fbc30, type: 3}
+  BetMetal: {fileID: 8300000, guid: 7192247d921a56fbb730bf20676b9a16, type: 3}
+  RevolverFire: {fileID: 8300000, guid: 5953a59bd8bc52df9f4ddfc747e13ebf, type: 3}
+  RevolverFireReaper: {fileID: 8300000, guid: e51c989987fa5dacae29cba4c4d34839, type: 3}
+  RevolverDryFire: {fileID: 8300000, guid: 411b2fb1092e5557a82695181a3dd90f, type: 3}
+  RevolverLoad: {fileID: 8300000, guid: 166d4f1337265d64abc613a1da6c9b63, type: 3}
+  RevolverSpin: {fileID: 8300000, guid: 0ff2e6c407ad589fbd63f2fcd66c8589, type: 3}
+  OpponentHit: {fileID: 8300000, guid: 1fab564a718a56388322cc73e3023ecc, type: 3}
+  ChairScrape: {fileID: 8300000, guid: 7bc3f9e2857e5f34b406b82a27b64263, type: 3}
+  ReaperAppear: {fileID: 8300000, guid: b4cd711f7c8a5a22b873e9c4ccff94b3, type: 3}
+  MatchWin: {fileID: 8300000, guid: 81071678c8d959c5af22065237ac4f79, type: 3}
+  MatchLose: {fileID: 8300000, guid: 935dd19910f8583781e077b61d1c5d6a, type: 3}
+  UiSelect: {fileID: 8300000, guid: cbb8aa637c5b57ea842d066f2917f331, type: 3}
